@@ -27,7 +27,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub Pages](https://your-solution-url.com)
+- Solution URL: [GitHub Pages](https://vinicius-duarte837.github.io/Desafios-FrontEnd/05-order-summary/)
 
 ## My process
 
