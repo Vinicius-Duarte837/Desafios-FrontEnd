@@ -30,7 +30,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [GitHub Pages]()
+- Solution URL: [GitHub Pages](https://vinicius-duarte837.github.io/Desafios-FrontEnd/06-product-preview-card/)
 
 ## My process
 
