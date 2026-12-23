@@ -8,6 +8,7 @@ Este repositório reúne uma coleção de pequenos projetos e desafios de interf
 - **03. Social Links Profile** | Iniciante | HTML5, CSS3 (Flexbox) | [Deploy](https://vinicius-duarte837.github.io/Desafios-FrontEnd/03-social-links-profile/)
 - **04. Profile Card Component** | Iniciante | HTML5, CSS3 (Flexbox) | [Deploy](https://vinicius-duarte837.github.io/Desafios-FrontEnd/04-profile-card-component/)
 - **05. Order Summary** | Iniciante | HTML5, CSS3 (Flexbox) | [Deploy](https://vinicius-duarte837.github.io/Desafios-FrontEnd/05-order-summary/)
+- **06. Product Preview Card** | Iniciante | HTML5, CSS3 (Flexbox) | [Deploy](https://vinicius-duarte837.github.io/Desafios-FrontEnd/06-product-preview-card/)
 
 ## Objetivos de Aprendizado
 
